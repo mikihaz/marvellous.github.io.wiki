@@ -1,5 +1,5 @@
 Welcome to the marvellous.github.io wiki!
-A Project on Website of Amuzement Theme Park by HTML Language.
+A Project on Website of Amazement Theme Park by HTML Language.
 
 *    Project Name – THE MARVELLOUS
 
